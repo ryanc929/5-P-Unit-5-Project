@@ -19,69 +19,90 @@ Select TWO Additional Features to Add
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
   <style>
+ html{
+animation: strobe 0.15s steps(1, end) 10;
+}
 
 .card {
-  background-color: #5d5dc4;
-  border: 1px solid #ccc;
+  border: 1px solid #0c92a9;
   padding: 15px;
   margin: 10px;
 }
 
 .highlight {
-  color: #d9534f;
+  color: #08e4f4;
   font-weight: bold;
 }
 
 .price {
-  background-color: #d3cfc1;
   padding: 2px 6px;
 }
 
+
 div {
   text-align: center;
-  font-family:'Palatino', Georgia, serif;
-  width: 100%;
-  height: 100%;
-  background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCraK1M6Hf0GULpY2BP_oy9y0cbVPHV0Sp8vvOpIyoTJvfvXBKPbpkkqg8&s=10) 50% 0 no-repeat;
+  font-family: 'Helvetica Neue', cursive;
   background-size:auto ;
 }
 
+body {
+  background-image: url("https://i.redd.it/umz26y82e3mg1.jpg");
+  width: 100%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  mix-blend-mode: difference;
+  background-repeat: repeat-50%;
+  background-size: cover;
+  color: white;
+}
+
 div {
+  align-items: center;
   width: 300px;
   border: 15px solid rgb(0, 0, 0);
   padding: 20px;
   margin: 20px;
 }
 
- body {
-    text-align: center;
+@keyframes strobe {
+  0%, 100% {
+    opacity: 1;
+    text-shadow: 0 0 10px, black, 0 0 25px #f20505, 0 0 50px rgb(255, 0, 34);
+    background-color: rgb(0, 0, 0);
+    filter: invert(100%);
+  }
+  50% {
+    opacity: 0;
+    text-shadow: none;
   }
 
-
   </style>
-</head>
 
+</head>
 <body>
 
 <h1>Congratulations,</h1>
 <h2><em>You have been invited to Osamason's <em>"Nocturnal"</em> album release party!</em></h2>
 
-<div class="real class">
-  <h3>Location: -</h3>
-  <p>Guests are expected to arrive 12:00 PM, doors close at 12:30.<span class="highlight">Caffeine and other stimulants are suggested and encouraged.</span> bla</p>
-</div>
-<img src="-------" alt="------">
+<div class="card">
+  <h3>Location: Tulum Night Club, Sunset Park</h3>
+  <p>Guests are expected to arrive 12:00 PM, doors close at 12:30.<span class="highlight">Caffeine and other stimulants are suggested and encouraged.</span></p>
 
-<div class="real class">
+<br>
+<img src="https://png.pngtree.com/thumb_back/fh260/background/20220220/pngtree-3d-rendered-illustration---jaw-bone-black-teeth-mandible-photo-image_15742484.jpg" alt="Osamason Signature" width="150" height="150">
+<br>
+
   <h3>Preformers:</h3>
   <ul> 
     <li>Che</li>
     <li>Ken Carson</li>
     <li>Osamason</li>
 </ul>
-<p>Drinks and food will be provided, any outside items will be taken apon arrival.<span class="price"></span></p>
+<p>Drinks and food will be provided, <span class="price">any outside items will be taken apon arrival.</span></p>
 </div>
-<img src="-------" alt="------">
+
+<img src="https://i.redd.it/d9xjdic4k8tg1.jpeg" alt="Osamason" width="500" height="500">
 
 </body>
 </html>
